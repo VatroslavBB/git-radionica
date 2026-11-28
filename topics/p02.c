@@ -12,6 +12,8 @@
 static const Question pitanja[] = {
     {"Najbolji kvart?",
      {"Kman", "Japirko", "Brda", "Varoš"}, 1},
+    {"Zastitnik Splita?",
+     {"Sv.Stipe", "Sv.Ante", "Sv.Nikola", "Sv.Duje",}, 3},
 };
 
 const Topic topic_p02 = {"p02", "Hrvatska i Split", pitanja, BROJ(pitanja)};
