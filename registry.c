@@ -17,6 +17,6 @@ const Topic *const registry[] = {
     /* ===== TIM C (parovi p06–p08): dodaj red ispod ove linije ===== */
 
     /* ===== TIM D (par p09): dodaj red ispod ove linije ===== */
-
+    &topic_p13,
     NULL
 };
