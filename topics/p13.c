@@ -14,6 +14,8 @@ static const Question pitanja[] = {
      {"Donald Trump", "Xi Ji Ping", "Mark Cuban", "Isaac Newton"}, 3},
     {"Koja životinja ima četri noge i rep a svi je vole?",
      {"Pasi", "Lavovi", "Tigrovi", "Majmuni"}, 0},
+    {"Koja je brzina svjetlosti?",
+     {"300000km/s", "0", "50km/h", "10000m/s"}, 0},
 };
 
 const Topic topic_p13 = {"p13", "Fizika / Životinje", pitanja, BROJ(pitanja)};
