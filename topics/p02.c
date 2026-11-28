@@ -12,6 +12,8 @@
 static const Question pitanja[] = {
     {"Najveca povrsinom zemlja na svijetu?",
      {"Rusija", "Kina", "SAD", "Brazil"}, 0},
+    {"Koji vozač je bio prvi u F11 2026?",
+     {"Verstappen", "Antonelli", "Hamilton", "Russell"}, 1},
 };
 
 const Topic topic_p02 = {"p02", "zemlja / F1", pitanja, BROJ(pitanja)};
