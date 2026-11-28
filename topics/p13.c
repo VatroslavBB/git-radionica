@@ -16,6 +16,8 @@ static const Question pitanja[] = {
      {"Pasi", "Lavovi", "Tigrovi", "Majmuni"}, 0},
     {"Koja je brzina svjetlosti?",
      {"300000km/s", "0", "50km/h", "10000m/s"}, 0},
+     {"Koja je velicina ekrana najbolja?",
+     {"15inch", "13inch", "16inch", "velicina nije bitna"}, 3},
 };
 
 const Topic topic_p13 = {"p13", "Fizika / Životinje", pitanja, BROJ(pitanja)};
