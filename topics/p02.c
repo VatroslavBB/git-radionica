@@ -10,10 +10,12 @@
 #include "quiz.h"
 
 static const Question pitanja[] = {
-    {"Najveca povrsinom zemlja na svijetu?",
-     {"Rusija", "Kina", "SAD", "Brazil"}, 0},
-    {"Najmanja povrsinom zemlja na svijetu?",
-     {"Vatikan", "Monako", "San Marino", "Liechtenstein"}, 0},
+    {"Najbolji kvart?",
+     {"Kman", "Japirko", "Brda", "Varoš"}, 1},
+    {"Zastitnik Splita?",
+     {"Sv.Stipe", "Sv.Ante", "Sv.Nikola", "Sv.Duje",}, 3},
+    {"Najjaca organizacija u split?",
+     {"McDonalds","Hajduk","DUMP","FESB Racing"}, 3},
 };
 
-const Topic topic_p02 = {"p02", "zemlja / F1", pitanja, BROJ(pitanja)};
+const Topic topic_p02 = {"p02", "Hrvatska i Split", pitanja, BROJ(pitanja)};
