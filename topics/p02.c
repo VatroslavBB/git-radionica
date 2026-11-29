@@ -14,4 +14,4 @@ static const Question pitanja[] = {
      {"Rusija", "Kina", "SAD", "Brazil"}, 0},
 };
 
-const Topic zemlja_p01 = {"p01", "zemlja / F1", pitanja, BROJ(pitanja)};
+const Topic topic_p02 = {"p02", "zemlja / F1", pitanja, BROJ(pitanja)};
